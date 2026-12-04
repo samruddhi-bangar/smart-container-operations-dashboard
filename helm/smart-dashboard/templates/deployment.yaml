@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: smart-dashboard
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: smart-dashboard
+
+  template:
+    metadata:
+      labels:
+        app: smart-dashboard
+
+    spec:
+      containers:
+      - name: smart-dashboard
+
+        image: smart-dashboard:v1
+
+        ports:
+        - containerPort: 80

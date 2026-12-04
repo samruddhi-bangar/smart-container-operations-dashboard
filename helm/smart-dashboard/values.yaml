@@ -1,0 +1,9 @@
+replicaCount: 1
+
+image:
+  repository: smart-dashboard
+  tag: v1
+
+service:
+  type: NodePort
+  port: 80
