@@ -14,6 +14,6 @@ provider "helm" {
 }
 
 resource "helm_release" "smart_dashboard" {
-  name       = "smart-dashboard"
-  chart      = "../helm/smart-dashboard"
+  name  = "smart-dashboard"
+  chart = "../helm/smart-dashboard"
 }

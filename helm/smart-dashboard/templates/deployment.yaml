@@ -5,7 +5,7 @@ metadata:
   name: smart-dashboard
 
 spec:
-  replicas: 1
+  replicas: {{ .Values.replicaCount }}
 
   selector:
     matchLabels:
@@ -20,7 +20,7 @@ spec:
       containers:
       - name: smart-dashboard
 
-        image: smart-dashboard:v1
+        image:  "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
 
         ports:
         - containerPort: 80
